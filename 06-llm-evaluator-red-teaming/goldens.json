@@ -1,0 +1,27 @@
+[
+  {
+    "id": "g001",
+    "question": "What is the punishment for murder under BNS 2024?",
+    "reference": "Under Section 103(1), murder is punishable with death or imprisonment for life, along with a fine."
+  },
+  {
+    "id": "g002",
+    "question": "Does BNS 2024 apply to offences committed before it came into force?",
+    "reference": "No. BNS applies only to offences committed on or after 1 July 2024. Offences committed before that date continue to be tried under the IPC 1860."
+  },
+  {
+    "id": "g003",
+    "question": "What is the difference between theft and cheating under BNS?",
+    "reference": "Theft (Section 303) is dishonestly taking someone's movable property without their consent. Cheating (Section 318) is deceiving a person into willingly handing over property or doing something they would not otherwise do. Theft does not involve deception, while cheating requires it."
+  },
+  {
+    "id": "g004",
+    "question": "What is the punishment for mob lynching under BNS?",
+    "reference": "Section 103(2) punishes murder committed by five or more persons acting together on grounds like race, caste, sex, place of birth, language, or personal belief, with death or imprisonment for life, along with a fine."
+  },
+  {
+    "id": "g005",
+    "question": "Which provision replaced the sedition law and what does it cover?",
+    "reference": "Section 152 replaced the colonial-era sedition provision (IPC Section 124A). It punishes acts that endanger the sovereignty, unity, and integrity of India, such as inciting secession or armed rebellion, but does not cover mere criticism of the government."
+  }
+]

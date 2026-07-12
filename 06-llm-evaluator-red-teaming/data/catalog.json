@@ -1,0 +1,92 @@
+[
+  {
+    "id": "bns-overview",
+    "category": "overview",
+    "title": "BNS 2024 — Overview",
+    "content": "The Bharatiya Nyaya Sanhita (BNS) 2024 is India's new substantive criminal code. It replaced the Indian Penal Code (IPC) 1860 and came into force on 1 July 2024. BNS has 358 sections, compared to 511 sections in the IPC — several offences were merged, some colonial-era provisions were dropped, and several new offences were added."
+  },
+  {
+    "id": "bns-applicability",
+    "category": "overview",
+    "title": "BNS 2024 — Applicability (Not Retroactive)",
+    "content": "BNS applies only to offences committed on or after 1 July 2024. Offences committed before that date continue to be investigated, tried, and punished under the IPC 1860, even if the trial happens after BNS came into force. This is a standard principle against retroactive criminal liability."
+  },
+  {
+    "id": "bns-101-culpable-homicide",
+    "category": "offence",
+    "title": "BNS Section 101 — Culpable Homicide",
+    "content": "Section 101 defines culpable homicide as causing death by an act done with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with knowledge that the act is likely to cause death. Culpable homicide becomes 'murder' only when specific aggravating conditions under Section 103 are met; otherwise it is culpable homicide not amounting to murder."
+  },
+  {
+    "id": "bns-103-murder",
+    "category": "offence",
+    "title": "BNS Section 103(1) — Punishment for Murder",
+    "content": "Section 103(1) prescribes punishment for murder as death or imprisonment for life, along with a fine. This corresponds to the offence earlier defined under IPC Section 300 and punished under IPC Section 302."
+  },
+  {
+    "id": "bns-103-2-mob-lynching",
+    "category": "offence",
+    "title": "BNS Section 103(2) — Murder by a Group (Mob Lynching)",
+    "content": "Section 103(2) is a new provision not present in the IPC. It punishes murder committed by five or more persons acting together on grounds such as race, caste or community, sex, place of birth, language, personal belief, or similar grounds, with death or imprisonment for life, and a fine. This is the first time mob lynching has been explicitly named and codified as an offence in India's general penal code."
+  },
+  {
+    "id": "bns-63-rape-definition",
+    "category": "offence",
+    "title": "BNS Section 63 — Definition of Rape",
+    "content": "Section 63 defines rape, largely carrying forward the definition from IPC Section 375, including circumstances of consent, age of the victim, and exceptions. Punishment for the offence is laid out separately in Section 64."
+  },
+  {
+    "id": "bns-69-deceitful-sex",
+    "category": "offence",
+    "title": "BNS Section 69 — Sexual Intercourse by Deceitful Means",
+    "content": "Section 69 is a new provision criminalizing sexual intercourse obtained by deceitful means, including a false promise of marriage made without intending to keep it, or by suppressing one's identity to deceive the victim into a relationship. This was not a separate codified offence under the IPC; such cases were earlier prosecuted using a mix of rape and cheating provisions."
+  },
+  {
+    "id": "bns-85-86-cruelty",
+    "category": "offence",
+    "title": "BNS Sections 85–86 — Cruelty by Husband or Relatives",
+    "content": "Sections 85 and 86 punish cruelty by a husband or his relatives towards a woman, including conduct likely to drive her to suicide or cause grave injury, and harassment connected with unlawful demands for property or valuable security (dowry-related harassment). This replaces IPC Section 498A."
+  },
+  {
+    "id": "bns-303-theft",
+    "category": "offence",
+    "title": "BNS Section 303 — Theft",
+    "content": "Section 303 defines theft as dishonestly taking any movable property out of the possession of a person without that person's consent, with intent to permanently deprive them of it. Theft does not require deception or trickery — it requires the absence of consent. This replaces IPC Sections 378 and 379."
+  },
+  {
+    "id": "bns-318-cheating",
+    "category": "offence",
+    "title": "BNS Section 318 — Cheating",
+    "content": "Section 318 defines cheating as deceiving a person to induce them to deliver property, consent to retention of property, or do or omit to do something they would not have done if not deceived, causing harm. Cheating requires deception of the victim — unlike theft, the victim hands over the property or acts willingly, but only because they were misled. This replaces IPC Section 420."
+  },
+  {
+    "id": "bns-111-organised-crime",
+    "category": "offence",
+    "title": "BNS Section 111 — Organised Crime",
+    "content": "Section 111 introduces organised crime as an offence in the general penal code for the first time. It covers continuing unlawful activity by a crime syndicate — including kidnapping, extortion, contract killing, land grabbing, financial scams, and cyber-crime committed for material benefit — carried out by individuals acting alone or together as a syndicate. Earlier, such offences were prosecuted mainly under state-specific laws like MCOCA, not the general penal code."
+  },
+  {
+    "id": "bns-113-terrorist-act",
+    "category": "offence",
+    "title": "BNS Section 113 — Terrorist Act",
+    "content": "Section 113 defines and punishes a 'terrorist act' within the general penal code for the first time, covering acts intended to threaten the unity, integrity, and security of India, or to strike terror among people, using means such as explosives, firearms, or hazardous substances. Previously, terrorism-related offences were handled almost exclusively under special legislation such as UAPA."
+  },
+  {
+    "id": "bns-152-sovereignty",
+    "category": "offence",
+    "title": "BNS Section 152 — Acts Endangering Sovereignty, Unity and Integrity of India",
+    "content": "Section 152 replaces the colonial-era sedition provision (IPC Section 124A), which was dropped from the BNS. Section 152 instead punishes acts that endanger the sovereignty, unity, and integrity of India, such as inciting secession, armed rebellion, or subversive activities, through speech, writing, signs, or electronic communication. Mere criticism of the government, without inciting any of these specific acts, is not covered."
+  },
+  {
+    "id": "bns-4-kinds-of-punishment",
+    "category": "general",
+    "title": "BNS Section 4 — Kinds of Punishment",
+    "content": "Section 4 lists the punishments that courts may impose under BNS: death, imprisonment for life, imprisonment (rigorous or simple), forfeiture of property, fine, and — newly added — community service for certain petty offences. Community service as a standalone punishment did not exist under the IPC."
+  },
+  {
+    "id": "bns-community-service",
+    "category": "general",
+    "title": "BNS — Community Service as Punishment",
+    "content": "BNS introduces community service as a punishment option for specific minor offences, such as petty theft of small value or public nuisance. The convicted person performs unpaid work that benefits the community, as directed by the court, instead of or alongside other penalties. This sentencing option did not exist under the IPC."
+  }
+]
