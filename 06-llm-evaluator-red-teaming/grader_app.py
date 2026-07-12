@@ -43,7 +43,7 @@ if st.button("Grade This Answer", type="primary"):
     except requests.exceptions.ConnectionError:
         st.error(
             "Can't reach the backend. Start it in another terminal first:\n\n"
-            "`uvicorn backend.main:app --reload --port 8091`"
+            "`uvicorn main:app --reload --port 8091`"
         )
         st.stop()
     except requests.exceptions.RequestException as e:

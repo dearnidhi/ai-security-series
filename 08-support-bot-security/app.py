@@ -40,7 +40,7 @@ if st.button("Send", type="primary"):
         resp.raise_for_status()
         data = resp.json()
     except requests.exceptions.ConnectionError:
-        st.error("Backend not running.\n\n`uvicorn backend.main:app --reload --port 8003`")
+        st.error("Backend not running.\n\n`uvicorn main:app --reload --port 8003`")
         st.stop()
     except requests.exceptions.RequestException as e:
         st.error(f"Error: {e}")

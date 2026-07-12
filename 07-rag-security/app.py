@@ -35,7 +35,7 @@ if st.button("Ask the AI", type="primary"):
         resp.raise_for_status()
         data = resp.json()
     except requests.exceptions.ConnectionError:
-        st.error("Backend not running. Start it first:\n\n`uvicorn backend.main:app --reload --port 8002`")
+        st.error("Backend not running. Start it first:\n\n`uvicorn main:app --reload --port 8002`")
         st.stop()
     except requests.exceptions.RequestException as e:
         st.error(f"Error: {e}")
